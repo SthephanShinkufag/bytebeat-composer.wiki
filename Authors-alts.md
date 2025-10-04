@@ -1,3 +1,5 @@
+Some authors may have different nicknames:
+
 * ANoUserXD: BSquareII, WilliamP692
 * aturned777: cokufaqikk, Kehkeown, YTRMI203
 * emelchenko: T_yknow
