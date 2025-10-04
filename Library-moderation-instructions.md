@@ -13,7 +13,7 @@ While logged in, the Bytebeat Player will show additional "Edit" links next to d
 
 Once you click on "Add a song", a new form with options will appear. You do not have to fill out any option if you cannot find anything suitable for it, but **please include as much information about the song as you can**.
 
-* Author: Whoever made the song. **Do not just blindly fill this out with what is listed on the post, because several alts may exist**. Look on the reddit profile / dollchan thread of the poster, and see if you can find other names in their bio/nickname that are already in the library. Examples: u/ALTERNUM_1 being MarioFan171, u/MaxMaxMaxXD being MT2023.
+* Author: Whoever made the song. **Do not just blindly fill this out with what is listed on the post, because several alts may exist**. Look on the reddit profile / dollchan thread of the poster, and see if you can find other names in their bio/nickname that are already in the library. Examples: u/ALTERNUM_1 being MarioFan171, u/MaxMaxMaxXD being MT2023. [Here is the list](https://github.com/SthephanShinkufag/bytebeat-composer/wiki/Authors-alts) of some authors alts.
 * Date: Whenever the song was created. If you can, **do not skip this!** Your browser determines the look of the date input on the form so it should be local to you. However, Dollchan's bytebeat player lists YYYY-MM-DD, and the Dollchan imageboard lists DD.MM.YY. Reddit normally shows "2 weeks ago" or something similar, but on desktop you can hover over this and it will give you a precise date.
 * Name: Whatever the song is named.
 * URL: A variable amount of links to sources of the song. If possible, **link to posts on both Reddit and Dollchan's imageboards**. You can have multiple URLs by using the "+" button.
