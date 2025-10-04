@@ -7,7 +7,9 @@ Once logged in, you should see such options:
 * "Make library files" - After making library changes, you need to click this button, it will update what is shown in the Bytebeat Player. Note that your browser may load an outdated, locally cached version of the library instead, so you need to clear the cache (Ctrl+Shift+R / Ctrl+F5 on desktop may give you results, else going to your browser settings for storage, privacy etc should get you someplace to clear the cache).
 * "Logout" - To log out if so needed.
 
-While logged in, the Bytebeat Player will show additional "Edit" links next to displayed library entries to edit any song details. (See below)
+While logged in, the Bytebeat Player will show additional interface for each song:
+* "Edit" link to edit any song details. (See below)
+* "Hash" link to copy song hash to clipboard. (See below)
 
 ## Song adding / editing form
 
@@ -19,7 +21,7 @@ Once you click on "Add a song", a new form with options will appear. You do not 
 * URL: A variable amount of links to sources of the song. If possible, **link to posts on both Reddit and Dollchan's imageboards**. You can have multiple URLs by using the "+" button.
 * Description: A song description. Examples: Any actual description, a note about the code such as "Very demanding on PC performance", a quote from the author describing a scene or otherwise, your own quote if you have the imagination, or whatever you see fit. Don't write mile-long texts.
 * Mode, sample rate, stereo: The mode is either "Bytebeat", "Signed bytebeat", "Floatbeat", or "Funcbeat". Common sample rates are 8000, 11025, 16000, 22050, 32000, 44100, and 48000. Make sure these are correct or the song will sound wrong! Be sure to tick the "Stereo" box if the song is stereo. Signs of stereo songs include 2 differently colored lines in the Waveform display, an array being returned, or you hearing different sounds in your two ears.
-* Remix source: If you know there's a remix, look for the remixed song in the library (feel free to add it if it isn't there). After finding the song in the library, open the "Edit" page and copy the contents of the "Hash" field. Then close the edit page, and paste the hash into this box. You can add multiple hashes using the "+" button for multiple remix sources.
+* Remix source: If you know there's a remix, look for the original remixed song in the library. Feel free to add it if it isn't in the library. After finding the song, click the "Hash" link to copy song hash to clipboard, then paste into this box. You can add multiple hashes using the "+" button for multiple remix sources.
 * Cover source: The name is the name of the covered song, and the URL is (at least traditionally) a Youtube link of the covered song. If you're participating in the ongoing YouTube AI age verification boycott you can just fill out the name and notify the other library moderators to find a suitable link.
 * Original code, Minified code, Formatted code: Simply copy the code of the song into the "Original code" box. If you make a version of the code that is as small as possible, paste it into the "Minified code" box. If you make a readable version of the code, paste that into the "Formatted code" box.
 * Draw mode / scale: If the code does something in the bytebeat player's built in visualiser, make sure to copy the visualiser settings here.
