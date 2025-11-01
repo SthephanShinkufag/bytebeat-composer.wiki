@@ -6,6 +6,8 @@ Some authors may have different nicknames:
 * Glebguything: Gaham, Gleb_Mii, Ok_District2473
 * hcdphobe: collabvmboye
 * MarioFan171: ALTERNUM_1, Semaphore
+* MT2023: MaxMaxMaxXD
 * PrincessPriscillaPT: Personal-Drama-4220
+* psubscirbe: Zopium
 * rubi: GetDolphinedLol
 * Two2Fall: Electrical-While6325
