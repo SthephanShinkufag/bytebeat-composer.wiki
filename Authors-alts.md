@@ -3,6 +3,7 @@ Some authors may have different nicknames:
 * ANoUserXD: BSquareII, WilliamP692
 * aturned777: cokufaqikk, Kehkeown, YTRMI203
 * BaenHoHoHo: LateBird8685
+* Decent-Manager-6169: Worst_Code_Ever
 * emelchenko: T_yknow
 * Glebguything: Gaham, Gleb_Mii, Ok_District2473
 * hcdphobe: collabvmboye
