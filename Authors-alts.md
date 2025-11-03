@@ -10,5 +10,5 @@ Some authors may have different nicknames:
 * MT2023: MaxMaxMaxXD
 * PrincessPriscillaPT: Personal-Drama-4220
 * psubscirbe: Zopium
-* rubi: GetDolphinedLol
+* rubi: GetDolphinedLol, ccret_0x07e9
 * Two2Fall: Electrical-While6325
