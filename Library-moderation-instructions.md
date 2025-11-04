@@ -20,8 +20,9 @@ Once you click on "Add a song", a new form with options will appear. You do not 
 * Name: Whatever the song is named.
 * URL: A variable amount of links to sources of the song. If possible, **link to posts on both Reddit and Dollchan's imageboards**. You can have multiple URLs by using the "+" button.
 * Description: Any actual song description:
-    * A quote from the author describing a scene or otherwise, your own quote if you have the imagination, or whatever you see fit;
-    * A mention of the competition and the taken place;
+    * A quote from the author describing a scene;
+    * Your own notes if you have an imagination, or whatever you see fit;
+    * A mention of the competition and the taken top-3 place;
     * A note about the code such as "Very demanding on performance";
     * A note about the visualizer drawing: "Set 'Diagram' mode and zoom to 2(-7)";
     * Don't write mile-long texts;
