@@ -23,8 +23,8 @@ Once you click on "Add a song", a new form with options will appear. You do not 
     * A quote from the author describing a scene or otherwise, your own quote if you have the imagination, or whatever you see fit;
     * A mention of the competition and the taken place;
     * A note about the code such as "Very demanding on performance";
-    * Please, don't write mile-long texts;
-    * Avoid "I/me" pronouns and rephrase without them, or use quotations: "I wrote this song by accident" - SthepanShi.
+    * Don't write mile-long texts;
+    * Avoid "I/me" pronouns and rephrase without them, or use quotations: "I wrote this song by accident" - SthephanShi.
 * Mode, sample rate, stereo: The mode is either "Bytebeat", "Signed bytebeat", "Floatbeat", or "Funcbeat". Common sample rates are 8000, 11025, 16000, 22050, 32000, 44100, and 48000. Make sure these are correct or the song will sound wrong! Be sure to tick the "Stereo" box if the song is stereo. Signs of stereo songs include 2 differently colored lines in the Waveform display, an array being returned, or you hearing different sounds in your two ears.
 * Remix source: If you know there's a remix, look for the original remixed song in the library. Feel free to add it if it isn't in the library. After finding the song, click the "Hash" link to copy song hash to clipboard, then paste into this box. You can add multiple hashes using the "+" button for multiple remix sources.
 * Cover source: The name is the name of the covered song, and the URL is (at least traditionally) a Youtube link of the covered song. If you're participating in the ongoing YouTube AI age verification boycott you can just fill out the name and notify the other library moderators to find a suitable link.
