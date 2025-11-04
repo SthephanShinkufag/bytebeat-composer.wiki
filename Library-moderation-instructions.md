@@ -23,6 +23,7 @@ Once you click on "Add a song", a new form with options will appear. You do not 
     * A quote from the author describing a scene or otherwise, your own quote if you have the imagination, or whatever you see fit;
     * A mention of the competition and the taken place;
     * A note about the code such as "Very demanding on performance";
+    * A note about the visualizer drawing: "Set 'Diagram' mode and zoom to 2(-7)";
     * Don't write mile-long texts;
     * Avoid "I/me" pronouns and rephrase without them, or use quotations: "I wrote this song by accident" - SthephanShi.
 * Mode, sample rate, stereo: The mode is either "Bytebeat", "Signed bytebeat", "Floatbeat", or "Funcbeat". Common sample rates are 8000, 11025, 16000, 22050, 32000, 44100, and 48000. Make sure these are correct or the song will sound wrong! Be sure to tick the "Stereo" box if the song is stereo. Signs of stereo songs include 2 differently colored lines in the Waveform display, an array being returned, or you hearing different sounds in your two ears.
