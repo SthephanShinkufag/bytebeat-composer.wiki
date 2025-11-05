@@ -35,7 +35,8 @@ Once you click on "Add a song", a new form with options will appear. You do not 
 * Tags: When editing, you may notice the tags "256", "1k", or "big". **Do not add these tags manually and do not remove these tags**. They are automatically determined in the backend based on code size. Some tags you can add are:
     * "c" for C-compatible songs;
     * "console" for when a song uses `throw` to display arbitrary text;
-    * "slow" for songs that are very demanding on performance.
+    * "slow" for songs that are very demanding on performance;
+    * "sample" for songs that use encoded audio samples (by PCM, for example).
 
 ## Double check
 
