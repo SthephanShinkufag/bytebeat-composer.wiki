@@ -13,3 +13,4 @@ Some authors may have different nicknames:
 * psubscirbe: Zopium
 * rubi: GetDolphinedLol, ccret_0x07e9
 * Two2Fall: Electrical-While6325
+* UltraDasher965: Practical_Bad
