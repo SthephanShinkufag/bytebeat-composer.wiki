@@ -1,6 +1,7 @@
 Some authors may have different nicknames:
 
 * ANoUserXD: BSquareII, WilliamP692
+* absolute197: 01qpt
 * aturned777: cokufaqikk, Kehkeown, YTRMI203
 * BaenHoHoHo: LateBird8685
 * Decent-Manager-6169: Worst_Code_Ever
