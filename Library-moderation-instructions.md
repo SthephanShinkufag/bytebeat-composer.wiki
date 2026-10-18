@@ -1,10 +1,10 @@
 ## Get started
 
-Open the Dollchan Bytebeat Player, open the "Settings" section in the library, go to the "Manage library" link and enter your chosen password if prompted.
+Open the Dollchan Bytebeat Player, click the "Manage" button and enter your name and password.
 
 Once logged in, you should see such options:
 * "Add a song" - Opens a form to add a song. (See below)
-* "Make library files" - After making library changes, you need to click this button, it will update what is shown in the Bytebeat Player. Note that your browser may load an outdated, locally cached version of the library instead, so you need to clear the cache (Ctrl+Shift+R / Ctrl+F5 on desktop may give you results, else going to your browser settings for storage, privacy etc should get you someplace to clear the cache).
+* "Change password" - To change your accound password. User credentials and login tokens are fully protected. All passwords are stored in the database as secure cryptographic hashes.
 * "Logout" - To log out if so needed.
 
 While logged in, the Bytebeat Player will show additional interface for each song:
@@ -13,7 +13,7 @@ While logged in, the Bytebeat Player will show additional interface for each son
 
 ## Song adding / editing form
 
-Once you click on "Add a song", a new form with options will appear. You do not have to fill out any option if you cannot find anything suitable for it, but **please include as much information about the song as you can**.
+Once you click on "Add a song", a new form with options will appear. You do not have to fill out any option if you cannot find anything suitable for it, but **please include as much information about the song as you can**. After making library changes, note that your browser may load an outdated, locally cached version of the library instead, so you need to clear the cache (Ctrl+Shift+R / Ctrl+F5 on desktop may give you results, else going to your browser settings for storage, privacy etc should get you someplace to clear the cache).
 
 * Author: Whoever made the song. **Do not just blindly fill this out with what is listed on the post, because several alts may exist**. Look on the reddit profile / dollchan thread of the poster, and see if you can find other names in their bio/nickname that are already in the library. [Here is the list](https://github.com/SthephanShinkufag/bytebeat-composer/wiki/Authors-alts) of some authors alts.
 * Date: Whenever the song was created. If you can, **do not skip this!** Your browser determines the look of the date input on the form so it should be local to you. However, Dollchan's bytebeat player lists YYYY-MM-DD, and the Dollchan imageboard lists DD.MM.YY. Reddit normally shows "2 weeks ago" or something similar, but on desktop you can hover over this and it will give you a precise date.
@@ -35,6 +35,7 @@ Once you click on "Add a song", a new form with options will appear. You do not 
 * Tags: When editing, you may notice the tags "256", "1k", or "big". **Do not add these tags manually and do not remove these tags**. They are automatically determined in the backend based on code size. Some tags you can add are:
     * "c" for C-compatible songs;
     * "console" for when a song uses `throw` to display arbitrary text;
+    * "port" for songs ported to bytebeat from other platform formats;
     * "slow" for songs that are very demanding on performance;
     * "sample" for songs that use encoded audio samples (by PCM, for example).
 
